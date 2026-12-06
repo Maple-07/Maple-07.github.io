@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import Container from "@/components/layout/Container";
 import GlassCard from "@/components/effects/GlassCard";
 import BackLink from "@/components/posts/BackLink";
-import CommentSection from "@/components/posts/CommentSection";
 import DonutChart from "@/components/effects/DonutChart";
 import ScrollGallery from "@/components/effects/ScrollGallery";
 import TravelMap from "@/components/effects/TravelMap";
@@ -67,7 +66,6 @@ export default async function InterestPage({ params }: { params: Promise<PagePar
           {Content ? <Content /> : null}
           <InterestEffect slug={slug} />
         </GlassCard>
-        <div className="mt-10"><CommentSection /></div>
       </div>
     </Container>
   );

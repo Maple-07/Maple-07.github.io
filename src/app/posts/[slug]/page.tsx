@@ -5,7 +5,6 @@ import BackLink from "@/components/posts/BackLink";
 import TagBadge from "@/components/ui/TagBadge";
 import Divider from "@/components/ui/Divider";
 import GlassCard from "@/components/effects/GlassCard";
-import CommentSection from "@/components/posts/CommentSection";
 import { getPostBySlug, getAllPosts } from "@/lib/posts";
 import { SITE } from "@/lib/constants";
 
@@ -47,7 +46,6 @@ export default async function PostPage({ params }: { params: Promise<PageParams>
           {PostContent ? <PostContent /> : null}
         </GlassCard>
         <Divider />
-        <CommentSection />
       </article>
     </Container>
   );

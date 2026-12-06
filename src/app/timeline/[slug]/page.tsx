@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import Container from "@/components/layout/Container";
 import GlassCard from "@/components/effects/GlassCard";
 import BackLink from "@/components/posts/BackLink";
-import CommentSection from "@/components/posts/CommentSection";
 import { getTimelineBySlug, getAllTimeline } from "@/lib/timeline";
 
 interface PageParams { slug: string; }
@@ -37,7 +36,6 @@ export default async function TimelinePage({ params }: { params: Promise<PagePar
           <p className="text-white/50 mb-10">{item.description}</p>
           {Content ? <Content /> : null}
         </GlassCard>
-        <div className="mt-10"><CommentSection /></div>
       </div>
     </Container>
   );

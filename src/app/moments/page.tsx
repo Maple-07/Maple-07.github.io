@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import Container from "@/components/layout/Container";
 import GlassCard from "@/components/effects/GlassCard";
 import AnimatedSection from "@/components/effects/AnimatedSection";
-import CommentSection from "@/components/posts/CommentSection";
 
 export const metadata: Metadata = {
   title: "照片墙",
@@ -42,9 +41,6 @@ export default function MomentsPage() {
             </div>
           </GlassCard>
         </AnimatedSection>
-        <div className="mt-10">
-          <CommentSection />
-        </div>
       </div>
     </Container>
   );

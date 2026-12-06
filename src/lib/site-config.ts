@@ -2,14 +2,6 @@ export interface PageConfig {
   backgroundImage: string;
 }
 
-export interface GiscusConfig {
-  repo: `${string}/${string}`;
-  repoId: string;
-  category: string;
-  categoryId: string;
-  mapping: "pathname" | "url" | "title";
-}
-
 export const PAGE_CONFIGS: Record<string, PageConfig> = {
   "/": { backgroundImage: "home.jpg" },
   "/posts": { backgroundImage: "posts.jpg" },
@@ -23,14 +15,6 @@ export const PAGE_CONFIGS: Record<string, PageConfig> = {
 
 export const DEFAULT_PAGE_CONFIG: PageConfig = {
   backgroundImage: "default.jpg",
-};
-
-export const GISCUS_CONFIG: GiscusConfig = {
-  repo: "YOUR_USERNAME/YOUR_REPO",
-  repoId: "R_kgDOXXXXXXX",
-  category: "Comments",
-  categoryId: "DIC_kwXXXXXXX",
-  mapping: "pathname",
 };
 
 export function getPageConfig(pathname: string): PageConfig {

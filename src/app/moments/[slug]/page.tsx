@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import Container from "@/components/layout/Container";
 import GlassCard from "@/components/effects/GlassCard";
 import BackLink from "@/components/posts/BackLink";
-import CommentSection from "@/components/posts/CommentSection";
 
 const MOMENTS = [
   { slug: "bg1", title: "背景图1-庄周", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "庄周梦蝶", image: "/images/backgrounds/home.jpg" },
@@ -55,9 +54,6 @@ export default async function MomentPage({ params }: { params: Promise<PageParam
             <p className="text-white/70 leading-relaxed text-base">{m.feeling}</p>
           </div>
         </GlassCard>
-        <div className="mt-10">
-          <CommentSection />
-        </div>
       </div>
     </Container>
   );
