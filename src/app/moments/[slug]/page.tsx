@@ -6,12 +6,15 @@ import BackLink from "@/components/posts/BackLink";
 import CommentSection from "@/components/posts/CommentSection";
 
 const MOMENTS = [
-  { slug: "sunset", title: "某个黄昏的天空", date: "2025-05-20", time: "18:30", weekday: "星期二", feeling: "那天晚霞特别美，橙色的光洒满了整个房间。站在窗前看了很久，觉得生活真好。", image: "/images/moments/placeholder-1.svg" },
-  { slug: "cafe", title: "街角的咖啡馆", date: "2025-05-15", time: "14:00", weekday: "星期四", feeling: "下午的咖啡馆很安静，只有我和老板两个人。点了一杯手冲，看了一下午书。", image: "/images/moments/placeholder-2.svg" },
-  { slug: "bookshelf", title: "书架的一角", date: "2025-05-10", time: "10:00", weekday: "星期六", feeling: "周末整理书架，发现很多被遗忘的书。每本都有一段回忆。", image: "/images/moments/placeholder-3.svg" },
-  { slug: "rain", title: "雨后的街道", date: "2025-05-05", time: "19:00", weekday: "星期一", feeling: "刚下过雨，空气里有泥土的味道。路灯倒映在湿润的地面上，很安静。", image: "/images/moments/placeholder-4.svg" },
-  { slug: "cat", title: "路边的野猫", date: "2025-04-28", time: "16:30", weekday: "星期日", feeling: "在巷子里遇到一只橘猫，它蹲在墙头看了我一眼，然后就走了。", image: "/images/moments/placeholder-5.svg" },
-  { slug: "sunset-window", title: "窗外的晚霞", date: "2025-04-20", time: "18:00", weekday: "星期三", feeling: "工作到一半抬头，正好看到窗外天空变成粉色。这样的时刻值得被记住。", image: "/images/moments/placeholder-6.svg" },
+  { slug: "bg1", title: "背景图1-庄周", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "庄周梦蝶", image: "/images/backgrounds/home.jpg" },
+  { slug: "bg2", title: "背景图2-苏轼", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "且将新火试新茶。诗酒趁年华。", image: "/images/backgrounds/about.jpg" },
+  { slug: "bg3", title: "背景图3-李商隐", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "留得残荷听雨声。", image: "/images/backgrounds/posts.jpg" },
+  { slug: "bg4", title: "背景图4-落日", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "待补充", image: "/images/backgrounds/moments.jpg" },
+  { slug: "photo1", title: "西安广仁寺", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "待补充", image: "/images/moments/1.jpg" },
+  { slug: "photo2", title: "学校落叶", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "待补充", image: "/images/moments/2.jpg" },
+  { slug: "photo3", title: "大唐不夜城", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "待补充", image: "/images/moments/3.jpg" },
+  { slug: "photo4", title: "学校花花1", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "待补充", image: "/images/moments/4.jpg" },
+  { slug: "photo5", title: "学校花花2", date: "2025-06-03", time: "21:00", weekday: "星期二", feeling: "待补充", image: "/images/moments/5.jpg" },
 ];
 
 interface PageParams { slug: string; }

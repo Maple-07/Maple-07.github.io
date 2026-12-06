@@ -5,7 +5,7 @@ import GlassCard from "@/components/effects/GlassCard";
 import BackLink from "@/components/posts/BackLink";
 import CommentSection from "@/components/posts/CommentSection";
 
-const CITIES = ["kyoto", "dali", "chiang-mai", "taipei", "tokyo", "chengdu"];
+const CITIES = ["Beijing", "Xian", "Wuhan", "Qingdao", "Kaifeng", "Nanjing"];
 
 interface PageParams { slug: string; }
 

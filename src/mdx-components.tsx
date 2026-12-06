@@ -17,7 +17,7 @@ const components: MDXComponents = {
     </h3>
   ),
   p: ({ children }) => (
-    <p className="text-base text-white/70 leading-relaxed mb-5">{children}</p>
+    <p className="text-lg text-white/70 leading-relaxed mb-5 font-[SimSun,STSong,宋体,serif]">{children}</p>
   ),
   a: ({ href, children }) => (
     <a
@@ -33,7 +33,7 @@ const components: MDXComponents = {
   ol: ({ children }) => (
     <ol className="list-decimal list-outside ml-5 mb-5 space-y-2 text-white/70">{children}</ol>
   ),
-  li: ({ children }) => <li className="leading-relaxed pl-1">{children}</li>,
+  li: ({ children }) => <li className="leading-relaxed pl-1 text-lg font-[SimSun,STSong,宋体,serif]">{children}</li>,
   blockquote: ({ children }) => (
     <blockquote className="border-l-4 border-accent/40 pl-5 italic text-white/50 my-8">
       {children}

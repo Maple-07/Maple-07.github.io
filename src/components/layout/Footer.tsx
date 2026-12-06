@@ -9,10 +9,6 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/50">
           <p>&copy; {new Date().getFullYear()} {SITE.name}. 保留一些权利。</p>
           <div className="flex items-center gap-4">
-            <a href="/rss.xml" className="hover:text-white/80 transition-colors">
-              RSS
-            </a>
-            <span>&middot;</span>
             <span>Built with care</span>
           </div>
         </div>

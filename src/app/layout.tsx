@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display, Noto_Serif_SC, Noto_Sans_SC } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -9,34 +8,13 @@ import { BgmProvider } from "@/context/BgmContext";
 import { SITE } from "@/lib/constants";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-playfair",
-});
-
-const notoSerif = Noto_Serif_SC({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-noto-serif",
-});
-
-const notoSans = Noto_Sans_SC({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  variable: "--font-noto-sans",
-});
-
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
     default: SITE.name,
     template: `%s | ${SITE.name}`,
   },
+  icons: { icon: "/favicon.png" },
   description: SITE.description,
   openGraph: {
     title: SITE.name,
@@ -51,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="zh-CN"
       suppressHydrationWarning
-      className={`${inter.variable} ${playfair.variable} ${notoSerif.variable} ${notoSans.variable} antialiased`}
+      className="antialiased"
     >
       <body className="min-h-screen flex flex-col font-sans">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>

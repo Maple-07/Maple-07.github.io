@@ -22,7 +22,9 @@ export interface Post extends PostMeta {
 const postsDirectory = path.join(process.cwd(), "src", "content", "posts");
 
 function computeReadingTime(content: string): { wordCount: number; readingTime: number } {
-  const wordCount = content.split(/\s+/).filter(Boolean).length;
+  const chineseChars = (content.match(/[一-鿿]/g) || []).length;
+  const englishWords = content.replace(/[一-鿿]/g, "").split(/\s+/).filter(Boolean).length;
+  const wordCount = chineseChars + englishWords;
   const readingTime = Math.max(1, Math.ceil(wordCount / 300));
   return { wordCount, readingTime };
 }

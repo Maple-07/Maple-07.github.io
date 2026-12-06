@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 枫咊的个人博客
 
-## Getting Started
+Next.js 16 + MDX 的纯静态个人博客，无服务端依赖，构建产物直接部署到 GitHub Pages。
 
-First, run the development server:
+- 在线地址：https://maple-07.github.io/
+- 文章目录：`src/content/`
+
+## 技术栈
+
+| 能力 | 实现 |
+| --- | --- |
+| 框架 | Next.js 16 App Router，`output: "export"` 静态导出 |
+| 内容 | MDX（`@next/mdx` + `gray-matter` 解析 frontmatter） |
+| 样式 | Tailwind CSS v4 |
+| 动效 | framer-motion |
+| 主题 | next-themes（跟随系统 / 手动切换） |
+
+## 本地开发
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # 生成静态站点到 out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 写文章
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+在 `src/content/posts/` 下新建 `.mdx` 文件，字段由 `src/lib/posts.ts` 解析。
+`draft: true` 的文章只在 `npm run dev` 时可见，不会进构建产物。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 部署
 
-## Learn More
+推送到 `master` 分支后，GitHub Actions（`.github/workflows/deploy.yml`）自动执行
+`npm ci && npm run build`，并把 `out/` 发布到 GitHub Pages。
 
-To learn more about Next.js, take a look at the following resources:
+**站点必须部署在域名根路径**（仓库名为 `Maple-07.github.io`）。
+页面里的图片、BGM 使用 `/images/...`、`/audio/...` 这类根绝对路径，
+部署到 `/<repo>/` 子路径会导致所有图片和音频 404。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 已知待办
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] 背景图与相册压缩为 WebP（当前 `public/images` 约 11MB，10 张图超过 500KB）
+- [ ] `favicon.png` 从 1.42MB 缩到 32×32 / 180×180
+- [ ] BGM（9.4MB）迁到对象存储，避免占用 GitHub Pages 的流量额度
+- [ ] 补回 RSS 输出（页脚的 RSS 入口已暂时移除）

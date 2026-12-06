@@ -1,19 +1,21 @@
 "use client";
 
 const BOOKS = [
-  { name: "文学小说", percent: 40, color: "#7eb8da" },
-  { name: "哲学随笔", percent: 20, color: "#818cf8" },
-  { name: "非虚构", percent: 20, color: "#34d399" },
-  { name: "诗歌", percent: 10, color: "#fbbf24" },
-  { name: "其他", percent: 10, color: "#f472b6" },
+  { name: "文学小说", percent: 20, color: "#7eb8da" },
+  { name: "历史传记", percent: 60, color: "#818cf8" },
+  { name: "古文典籍", percent: 5, color: "#34d399" },
+  { name: "诗词", percent: 10, color: "#fbbf24" },
+  { name: "其他", percent: 5, color: "#f472b6" },
 ];
 
 const BOOKLIST = [
-  { title: "百年孤独", author: "加西亚·马尔克斯", url: "#", stars: 5, review: "第三次重读，每次都有新的感受。" },
-  { title: "挪威的森林", author: "村上春树", url: "#", stars: 5, review: "青春、爱情与死亡的温柔叙述。" },
-  { title: "思考，快与慢", author: "丹尼尔·卡尼曼", url: "#", stars: 4, review: "改变了我对思维方式的理解。" },
-  { title: "活着", author: "余华", url: "#", stars: 5, review: "简单却震撼人心的故事。" },
-  { title: "小王子", author: "安托万·德·圣-埃克苏佩里", url: "#", stars: 4, review: "每个年龄段读都有不同体会。" },
+  { title: "竹林里的风", author: "西岭雪", url: "#", stars: 3, review: "文笔不错，主观色彩有点重。" },
+  { title: "明朝那些事儿1", author: "当年明月", url: "#", stars: 5, review: "推荐电子书看评论，教你做人系列。" },
+  { title: "苏轼传", author: "王水照，崔铭", url: "#", stars: 5, review: "祖宗伟大，无需多言。" },
+  { title: "纵马踏花向自由", author: "子非秋月", url: "#", stars: 3, review: "遣词造句不甚通顺，比较一般。" },
+  { title: "一直游到海水变蓝", author: "余华", url: "#", stars: 5, review: "立意很棒。" },
+  { title: "活着", author: "余华", url: "#", stars: 4, review: "说实话，我没太看懂。" },
+  { title: "西夏陵", author: "唐荣尧", url: "#", stars: 4, review: "荒谬又壮丽的戎羌悲歌。" },
 ];
 
 function Stars({ count }: { count: number }) {
@@ -73,7 +75,7 @@ export default function DonutChart() {
         </div>
       </div>
 
-      <h3 className="font-serif text-xl font-semibold text-white mt-12 mb-6">书单推荐</h3>
+      <h3 className="font-serif text-xl font-semibold text-white mt-12 mb-6">读过存档（大学期间）</h3>
       <div className="space-y-3">
         {BOOKLIST.map((book, i) => (
           <div key={i} className="glass p-4 rounded-xl">

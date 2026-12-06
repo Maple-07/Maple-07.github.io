@@ -11,12 +11,15 @@ export const metadata: Metadata = {
 };
 
 const PHOTOS = [
-  { slug: "sunset", src: "/images/moments/placeholder-1.svg", alt: "某个黄昏的天空", caption: "某个黄昏的天空" },
-  { slug: "cafe", src: "/images/moments/placeholder-2.svg", alt: "街角的咖啡馆", caption: "街角的咖啡馆" },
-  { slug: "bookshelf", src: "/images/moments/placeholder-3.svg", alt: "书架的一角", caption: "书架的一角" },
-  { slug: "rain", src: "/images/moments/placeholder-4.svg", alt: "雨后的街道", caption: "雨后的街道" },
-  { slug: "cat", src: "/images/moments/placeholder-5.svg", alt: "路边的野猫", caption: "路边的野猫" },
-  { slug: "sunset-window", src: "/images/moments/placeholder-6.svg", alt: "窗外的晚霞", caption: "窗外的晚霞" },
+  { slug: "bg1", src: "/images/backgrounds/home.jpg", alt: "背景图1", caption: "背景图1" },
+  { slug: "bg2", src: "/images/backgrounds/about.jpg", alt: "背景图2", caption: "背景图2" },
+  { slug: "bg3", src: "/images/backgrounds/posts.jpg", alt: "背景图3", caption: "背景图3" },
+  { slug: "bg4", src: "/images/backgrounds/moments.jpg", alt: "背景图4", caption: "背景图4" },
+  { slug: "photo1", src: "/images/moments/1.jpg", alt: "西安广仁寺", caption: "西安广仁寺" },
+  { slug: "photo2", src: "/images/moments/2.jpg", alt: "学校落叶", caption: "学校落叶" },
+  { slug: "photo3", src: "/images/moments/3.jpg", alt: "大唐不夜城", caption: "大唐不夜城" },
+  { slug: "photo4", src: "/images/moments/4.jpg", alt: "学校花花1", caption: "学校花花1" },
+  { slug: "photo5", src: "/images/moments/5.jpg", alt: "学校花花2", caption: "学校花花2" },
 ];
 
 export default function MomentsPage() {
@@ -37,7 +40,6 @@ export default function MomentsPage() {
                 </Link>
               ))}
             </div>
-            <p className="text-center text-white/30 text-sm mt-12">更多瞬间正在路上...</p>
           </GlassCard>
         </AnimatedSection>
         <div className="mt-10">

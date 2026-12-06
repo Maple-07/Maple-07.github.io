@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-serif: "Playfair Display", "Noto Serif SC", Georgia, serif;
-  --font-sans: "Inter", "Noto Sans SC", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+  --font-serif: Georgia, "Noto Serif SC", "SimSun", "宋体", serif;
+  --font-sans: system-ui, -apple-system, "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-mono: "Cascadia Code", "Fira Code", "Courier New", monospace;
 
   --color-cream: transparent;
   --color-ink: #f0ece6;
@@ -49,7 +49,7 @@ body {
   }
 
   .glass h1, .glass h2, .glass h3, .glass h4, .glass p, .glass span, .glass a, .glass time, .glass li, .glass blockquote {
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
   }
 
   /* Nav bar */
